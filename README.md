@@ -18,7 +18,7 @@ An Android app (built for the Galaxy S24, works on Android 13+) that vibrates wi
 
 ## Install on your phone
 
-1. On the phone, open **https://github.com/ThomasWCode/NotificationVibrator/releases/tag/latest**. Each push to the repository rebuilds this release.
+1. On the phone, open **https://github.com/werkeln/NotificationVibrator/releases/tag/latest**. Each push to the repository rebuilds this release.
 2. Tap **NotificationVibrator.apk** to download it, then open it. If asked, allow your browser to **Install unknown apps**.
 3. If Play Protect warns that the app is unrecognised, choose **Install anyway**. The warning appears because the app isn't from the Play Store.
 4. Updates install over the old version and keep your settings, because every build is signed with the same key (`app/debug.keystore`).
